@@ -223,7 +223,7 @@ GEM
       net-smtp
     marcel (1.2.1)
     matrix (0.4.3)
-    mini_exiftool (2.14.0)
+    mini_exiftool (2.15.0)
       ostruct (>= 0.6.0)
       pstore (>= 0.1.3)
     mini_mime (1.1.5)
@@ -323,7 +323,7 @@ GEM
       actionpack (>= 7.0.0)
       activesupport (>= 7.0.0)
       rack
-    pstore (0.2.1)
+    pstore (0.3.0)
     public_suffix (6.0.2)
     puma (8.1.4)
       nio4r (~> 2.0)
@@ -542,7 +542,7 @@ DEPENDENCIES
   importmap-rails
   jbuilder
   kamal
-  mini_exiftool (~> 2.11)
+  mini_exiftool (~> 2.15)
   neighbor
   oauth (~> 1.1)
   oauth2 (~> 2.1)

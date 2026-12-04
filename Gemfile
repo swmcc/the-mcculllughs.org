@@ -6,7 +6,7 @@ gem "devise"
 gem "dotenv-rails"
 gem "image_processing", "~> 2.2"
 gem "ruby-vips", "~> 2.2" # image_processing 2.0 dropped this as a dependency; required for Active Storage variants
-gem "mini_exiftool", "~> 2.11"
+gem "mini_exiftool", "~> 2.15"
 gem "importmap-rails"
 gem "jbuilder"
 gem "kamal", require: false
